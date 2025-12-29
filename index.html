@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manoj Eswar Naveen Chintu — Resume</title>
+  <meta name="description" content="Resume of Manoj Eswar Naveen Chintu (Data Engineer / Data Analyst)" />
+  <style>
+    :root{
+      --text:#111;
+      --muted:#555;
+      --line:#e6e6e6;
+      --bg:#fff;
+      --chip:#f6f6f6;
+      --link:#0b57d0;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background:var(--bg);
+      line-height:1.45;
+    }
+    a{color:var(--link); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .page{
+      max-width: 980px;
+      margin: 40px auto;
+      padding: 0 20px 60px;
+    }
+    header{
+      border-bottom: 2px solid var(--line);
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+    }
+    h1{
+      font-size: 34px;
+      line-height:1.1;
+      margin: 0 0 10px;
+      letter-spacing: -0.02em;
+    }
+    .meta{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px 18px;
+      color:var(--muted);
+      font-size:14px;
+    }
+    .meta span{white-space:nowrap}
+    section{margin-top:22px}
+    h2{
+      font-size:16px;
+      margin: 0 0 10px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color:#222;
+    }
+    .card{
+      border:1px solid var(--line);
+      border-radius:14px;
+      padding:14px 16px;
+      background:#fff;
+    }
+    .summary{font-size:15px; color:#222}
+    .row{
+      display:flex;
+      justify-content:space-between;
+      gap:16px;
+      flex-wrap:wrap;
+    }
+    .role{
+      font-weight:700;
+      font-size:15px;
+      margin:0;
+    }
+    .org{
+      font-weight:600;
+      color:#222;
+    }
+    .where, .when{
+      color:var(--muted);
+      font-size:13px;
+      margin:2px 0 0;
+    }
+    ul{
+      margin:10px 0 0 18px;
+      padding:0;
+    }
+    li{margin:6px 0; color:#222}
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+    }
+    .skills{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      margin-top:10px;
+    }
+    .chip{
+      background:var(--chip);
+      border:1px solid var(--line);
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:13px;
+      color:#222;
+    }
+    .kv{
+      margin-top:8px;
+      color:#222;
+      font-size:14px;
+    }
+    .kv strong{color:#111}
+    .muted{color:var(--muted)}
+    .two-col{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:16px;
+      align-items:start;
+    }
+    .spacer{height:8px}
+
+    @media (max-width: 820px){
+      .grid, .two-col{grid-template-columns:1fr}
+      h1{font-size:30px}
+    }
+
+    /* Print */
+    @media print{
+      body{background:#fff}
+      .page{margin:0; max-width:none}
+      a{color:#000; text-decoration:none}
+      .card{border:1px solid #ddd}
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>Manoj Eswar Naveen Chintu</h1>
+      <div class="meta">
+        <span>Dallas, TX</span>
+        <span><a href="tel:+19452674100">(945) 267-4100</a></span>
+        <span><a href="mailto:naveenchintu8333@gmail.com">naveenchintu8333@gmail.com</a></span>
+        <span>
+          <a href="https://www.linkedin.com/in/manoj-eswar-naveen-chintu-5175961b1" target="_blank" rel="noopener">
+            LinkedIn
+          </a>
+        </span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <div class="card summary">
+        I’m a recent master’s graduate in Business Analytics with 2 years of professional experience in data engineering and analytics.
+        Skilled in building scalable ETL pipelines, transforming complex datasets and developing dashboards that support business decisions.
+        Proficient in Python, SQL, Snowflake, AWS, and Tableau, with hands-on experience in data warehousing, cloud services, and real-time data visualization.
+        Good knowledge of both technical implementation and business problem-solving across healthcare, insurance, and sustainability domains.
+      </div>
+    </section>
+
+    <section class="two-col">
+      <div>
+        <h2>Professional Experience</h2>
+
+        <div class="card">
+          <div class="row">
+            <div>
+              <p class="role">Data Engineer</p>
+              <div class="where"><span class="org">Community Dreams Foundations</span> — FL, USA</div>
+            </div>
+            <div class="when">February 2025 – Current</div>
+          </div>
+          <ul>
+            <li>Built automated ETL pipelines using Python to ingest and transform data from diverse sources (CSV, JSON, APIs) for clean energy deployment records.</li>
+            <li>Loaded processed data into Snowflake using Snowpipe and bulk copy commands, reducing batch processing time by 3+ hours and resolving schema inconsistencies.</li>
+            <li>Assessed and ensured data quality using AWS Glue, maintaining data integrity and enabling 99.9% uptime for dashboards tracking solar panel installations and community electrification progress.</li>
+            <li>Developed dynamic Tableau dashboards connected to Snowflake data sources, enabling real-time visualization of key metrics and improving data-driven decision-making for regional stakeholders.</li>
+            <li>Partnered with business users to define KPIs for insurance and healthcare data workflows, integrating them into centralized dashboards and alerts.</li>
+          </ul>
+        </div>
+
+        <div class="spacer"></div>
+
+        <div class="card">
+          <div class="row">
+            <div>
+              <p class="role">Data Analyst</p>
+              <div class="where"><span class="org">Cognizant Technology</span> — Hyderabad, India</div>
+            </div>
+            <div class="when">August 2021 – December 2022</div>
+          </div>
+          <ul>
+            <li>Queried SQL databases to identify sales trends across multiple regions for GSK, uncovering key patterns over four months that supported strategic business decisions.</li>
+            <li>Designed and delivered interactive Tableau dashboards, providing critical insights for business reviews and enhancing visibility for stakeholders.</li>
+            <li>Cleaned and validated large datasets stored in AWS Data Lake, fixing 100+ issues that improved data integrity by 20% critical for GSK’s sustainability and compliance reporting.</li>
+            <li>Created end-to-end documentation of data processes, making it easier for new analysts and cross-functional teams to contribute to GSK’s ongoing R&amp;D initiatives.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div>
+        <h2>Education</h2>
+        <div class="card">
+          <div class="row">
+            <div>
+              <div class="org">The University of Texas at Dallas</div>
+              <div class="muted">Master of Science, Business Analytics</div>
+            </div>
+            <div class="when">December 2024</div>
+          </div>
+
+          <div class="spacer"></div>
+
+          <div class="row">
+            <div>
+              <div class="org">Vellore Institute of Technology, Vellore, India</div>
+              <div class="muted">Bachelor of Engineering, Mechanical Engineering</div>
+            </div>
+            <div class="when">May 2022</div>
+          </div>
+        </div>
+
+        <div class="spacer"></div>
+
+        <h2>Skills</h2>
+        <div class="card">
+          <div class="kv"><strong>Programming Languages:</strong> Python, SQL</div>
+          <div class="kv"><strong>Data Engineering Tools:</strong> Apache Spark, Docker, Hadoop, Snowflake</div>
+          <div class="kv"><strong>Cloud Platforms:</strong> AWS (S3, Lambda, Glue, Athena)</div>
+          <div class="kv"><strong>Databases:</strong> PostgreSQL, SQL Server, MySQL, MongoDB</div>
+          <div class="kv"><strong>Visualization Tools:</strong> Tableau</div>
+          <div class="kv"><strong>CRM Tools:</strong> Salesforce (Report Generation, Dashboard Creation, Data Management)</div>
+          <div class="kv"><strong>Expertise Areas:</strong> ETL Processes, Data Warehousing, Big Data, Data Pipelines</div>
+
+          <div class="skills" aria-label="Skill chips">
+            <span class="chip">Python</span>
+            <span class="chip">SQL</span>
+            <span class="chip">Snowflake</span>
+            <span class="chip">AWS</span>
+            <span class="chip">Tableau</span>
+            <span class="chip">Spark</span>
+            <span class="chip">Glue</span>
+            <span class="chip">Athena</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Academic Project Experience</h2>
+      <div class="card">
+        <p class="role">Spotify Data Analysis Project <span class="muted">(MS – Business Analytics)</span></p>
+        <ul>
+          <li>Stored large Spotify datasets in AWS S3 buckets for scalable and cost-effective data storage.</li>
+          <li>Designed and deployed AWS Lambda functions using Python to automate the ETL process, handling data cleansing, normalization, and transformation tasks efficiently.</li>
+          <li>Utilized AWS Glue Crawler to catalog metadata and schema, enabling seamless querying of the data with AWS Athena.</li>
+          <li>Performed advanced querying on song features such as tempo, valence, energy, and danceability to uncover trends in popular music over time, using Athena and Pandas for in-depth analysis.</li>
+        </ul>
+
+        <div class="spacer"></div>
+
+        <p class="role">Roller Coaster Data Analysis <span class="muted">(MS – Business Analytics)</span></p>
+        <ul>
+          <li>Used Python, Pandas, and NumPy to clean and preprocess a global dataset of roller coasters.</li>
+          <li>Conducted exploratory analysis with Pandas and created summary statistics to understand trends in speed, height, and status.</li>
+          <li>Visualized patterns using Matplotlib and Seaborn, including scatterplots, histograms, and boxplots.</li>
+          <li>Leveraged Jupyter Notebook for interactive development and documentation of the analysis process.</li>
+        </ul>
+
+        <div class="spacer"></div>
+
+        <p class="role">Movie Recommendation Service <span class="muted">(MS – Business Analytics)</span></p>
+        <ul>
+          <li>Designed MySQL database schema, executed data processing, and conducted exploratory analysis.</li>
+          <li>Extracted raw data from multiple sources (movie databases and user interaction logs) and used ETL processes to clean and preprocess data, handling missing values, inconsistencies, and outliers.</li>
+          <li>Applied SQL to conduct exploratory analysis and demonstrated proficiency in database design, data processing, and analytical querying to develop a robust movie recommendation system.</li>
+        </ul>
+
+        <div class="spacer"></div>
+
+        <p class="role">Visualizing the Impact of COVID-19 on the US Healthcare System <span class="muted">(Tableau, MS – Business Analytics)</span></p>
+        <ul>
+          <li>Conducted a comprehensive data analysis on COVID-19 test results, positive cases, hospitalizations, and ICU utilization across the United States in 2020.</li>
+          <li>Performed data cleaning and manipulation using Excel to prepare datasets for analysis.</li>
+          <li>Built Tableau visuals to identify trends, patterns, and geographic/demographic disparities, using charts like bar charts, treemaps, bubble charts, histograms, and maps to support stakeholder decisions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Leadership Experience and Achievements</h2>
+      <div class="card">
+        <p class="role">Salesforce Event, TDigital <span class="muted">— Participant (March 2024)</span></p>
+        <ul>
+          <li>Participated in a Salesforce event organized by TDigital focused on generating reports and dashboards based on given data.</li>
+          <li>Launched an innovative Salesforce software platform for CCF to manage children and family data; reduced data entry time by 30 hours monthly, allowing staff to focus on critical family support initiatives.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Work Authorization</h2>
+      <div class="card">
+        Eligibility: Eligible to work in the U.S. for internships and for full-time employment for up to 36 months without sponsorship.
+      </div>
+    </section>
+  </main>
+</body>
+</html>
